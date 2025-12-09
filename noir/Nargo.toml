@@ -1,0 +1,6 @@
+[package]
+name = "private_liquidity"
+type = "bin"
+authors = ["zkHiddenLiquidity"]
+compiler_version = ">=0.18.0"
+
